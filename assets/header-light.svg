@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Wisnu Budi Wijaya — Power Systems, Renewable Energy, and IoT R&amp;D">
+  <defs>
+    <pattern id="grid-light" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#0A0A0A" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Container -->
+  <rect x="0.5" y="0.5" width="899" height="219" rx="10" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="218" rx="9" fill="url(#grid-light)"/>
+
+  <!-- Subtle 3-Phase AC Sine Wave Motif (Right Side) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 520 112 C 560 54, 600 54, 640 112 C 680 170, 720 170, 760 112 C 800 54, 840 54, 880 112" stroke="#0A0A0A" stroke-opacity="0.22" stroke-width="1.4"/>
+    <path d="M 520 112 C 560 170, 600 170, 640 112 C 680 54, 720 54, 760 112 C 800 170, 840 170, 880 112" stroke="#0A0A0A" stroke-opacity="0.11" stroke-width="1.1"/>
+    <path d="M 520 112 Q 580 82, 640 112 T 760 112 T 880 112" stroke="#0A0A0A" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="510" y1="112" x2="882" y2="112" stroke="#0A0A0A" stroke-opacity="0.08" stroke-width="1"/>
+    <circle cx="640" cy="112" r="3" fill="#0A0A0A" fill-opacity="0.45"/>
+    <circle cx="760" cy="112" r="3" fill="#0A0A0A" fill-opacity="0.45"/>
+  </g>
+  <rect x="510" y="1" width="389" height="218" rx="9" fill="url(#fade-light)"/>
+
+  <!-- Top Micro Label -->
+  <rect x="40" y="34" width="322" height="24" rx="12" fill="#F5F5F5" stroke="#E5E5E5" stroke-width="1"/>
+  <circle cx="56" cy="46" r="3" fill="#0A0A0A"/>
+  <text x="68" y="50" fill="#525252" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.2">ELECTRICAL ENGINEERING // R&amp;D</text>
+
+  <!-- Main Name -->
+  <text x="40" y="114" fill="#0A0A0A" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2">Wisnu Budi Wijaya</text>
+
+  <!-- Subtitle -->
+  <text x="40" y="144" fill="#525252" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" letter-spacing="0.1">Power Analysis  ·  High &amp; Low Voltage  ·  Renewable Energy (PV)  ·  IoT</text>
+
+  <!-- Bottom Hairline & Metadata -->
+  <line x1="40" y1="170" x2="860" y2="170" stroke="#EBEBEB" stroke-width="1"/>
+  <text x="40" y="194" fill="#525252" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">wbwijaya.my.id</text>
+  <text x="168" y="194" fill="#D4D4D4" font-family="ui-monospace, monospace" font-size="11">/</text>
+  <text x="184" y="194" fill="#525252" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">nusanergy.web.id</text>
+  <text x="860" y="194" text-anchor="end" fill="#A3A3A3" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">GITHUB.COM/WBWIJAYA</text>
+</svg>
