@@ -6,65 +6,121 @@
 
 <br />
 
-Electrical Engineering student at **Universitas Mulawarman** focused on **Power System Analysis**, **High & Low Voltage Engineering**, **Solar PV (EBT)**, and **IoT Instrumentation**. This profile indexes live engineering workspaces, active R&D platforms, and experimental 3D simulation architecture.
+Electrical Engineering (S1) undergraduate at **Universitas Mulawarman** specializing in **Power System Analysis**, **High & Low Voltage Engineering**, **Renewable Energy / Solar PV (EBT)**, and **IoT & R&D Instrumentation** — complemented by applied **AI Engineering (Google AI Professional Certificate × Ekraf RI)** and **Interactive 3D Web Simulation**.
 
-`Portfolio` [wbwijaya.my.id](https://wbwijaya.my.id) &nbsp;·&nbsp; `LinkedIn` [in/wbwijaya](https://www.linkedin.com/in/wbwijaya/) &nbsp;·&nbsp; `Platform` [nusanergy.web.id](https://nusanergy.web.id) &nbsp;·&nbsp; `Email` [wbwijaya12@gmail.com](mailto:wbwijaya12@gmail.com)
+`Portfolio & CV` [wbwijaya.my.id](https://wbwijaya.my.id) &nbsp;·&nbsp; `LinkedIn` [in/wbwijaya](https://www.linkedin.com/in/wbwijaya/) &nbsp;·&nbsp; `Email` [wbwijaya12@gmail.com](mailto:wbwijaya12@gmail.com)
 
 ---
 
-### `01` Core Engineering Focus
+### `CV` Curriculum Vitae & Credentials Snapshot
 
-| Domain | Engineering Scope | Primary Stack |
+| Track | Profile & Verified Credentials | Reference |
 | :--- | :--- | :--- |
-| **Power Analysis & HV** | Load flow, short-circuit studies, protection coordination, high-voltage systems | `ETAP` `PSIM` `AutoCAD` `Python` |
-| **Renewable Energy (EBT)** | Solar PV sizing, irradiance modeling, grid integration, clean energy literacy | `pvlib` `PyPSA` `pandapower` |
-| **Low Voltage & IoT R&D** | Electrical panels, energy metering, telemetry pipelines, embedded hardware | `ESP32` `MQTT` `Modbus` `C/C++` |
-| **Web, AI & 3D Simulation** | Interactive WebGL hardware/energy simulators, editorial UI, AI-assisted design systems | `React` `Three.js` `Tailwind` `GSAP` |
+| **Education** | B.Eng. (S1) Electrical Engineering — **Universitas Mulawarman** | `Power Systems` `HV/LV` `EBT` |
+| **Core Engineering** | Load flow & short-circuit analysis, protection coordination, PV sizing, ESP32/Modbus IoT | `ETAP` `PSIM` `Python` `C/C++` |
+| **AI & Certification** | **Google AI Professional Certificate × Ekraf RI** — AI Capstone Builder (*Aksi Rasa*) | [aksirasa.netlify.app](https://aksirasa.netlify.app/) |
+| **Full CV & Dossier** | Complete academic track, engineering logs, and technical publications | [wbwijaya.my.id](https://wbwijaya.my.id) |
 
 ---
 
-### `02` Project Index (Synchronized Status)
+### `01` Core Engineering & Technical Scope
 
-#### `LIVE` Production Systems
+| Domain | Defined Engineering Scope | Primary Stack |
+| :--- | :--- | :--- |
+| **Power Analysis & HV** | Load flow modeling, fault/short-circuit calculation, relay protection coordination, and high-voltage isolation principles | `ETAP` `PSIM` `AutoCAD` `Python` |
+| **Renewable Energy (EBT)** | Solar PV array sizing, irradiance & yield simulation, microgrid integration, and clean energy education platforms | `pvlib` `PyPSA` `pandapower` |
+| **Low Voltage & IoT R&D** | Distribution panel layout, real-time kW/kWh metering, MQTT/Modbus telemetry pipelines, and field sensor nodes | `ESP32` `MQTT` `Modbus` `C/C++` |
+| **AI, Web & 3D Simulation** | Gemini AI integration, editorial monochrome interfaces, scrubbed scroll motion, and PBR Three.js engineering labs | `React` `TypeScript` `Three.js` `GSAP` |
+
+---
+
+### `02` Synchronized Project Index
+
+<!-- AUTO-SYNC:PROJECTS:START -->
+#### `LIVE` Primary Production
 | Project | Access | Scope & Status |
 | :--- | :--- | :--- |
-| **Personal Hub & Portfolio** | [wbwijaya.my.id](https://wbwijaya.my.id) | `Production` — Minimalist monochrome personal website, engineering portfolio, and documentation hub. |
-| **Power & IoT Engineering Lab** | [WBWijaya/power-iot-learning-lab](https://github.com/WBWijaya/power-iot-learning-lab) | `Production` — Core open-source study lab for power system modeling, Solar PV (EBT), and IoT metering. |
+| **Personal Hub & Portfolio** | [Live · wbwijaya.my.id](https://wbwijaya.my.id) · `Private Repo` | `Primary Production` — Primary production personal website, CV hub, and engineering documentation archive. |
+
+#### `CERT` Certified AI Capstone (Live Demo)
+| Project | Access | Scope & Status |
+| :--- | :--- | :--- |
+| **Aksi Rasa — QR Feedback & Gemini AI Platform** | [Live · aksirasa.netlify.app](https://aksirasa.netlify.app/) · `Private Repo` | `Certified AI Capstone` — QR customer feedback platform with Gemini AI insight synthesis and PDF/XLSX export. (`Google AI Professional Certificate × Ekraf RI`) |
 
 #### `DEV` In Development
 | Project | Access | Scope & Status |
 | :--- | :--- | :--- |
-| **Nusanergy** | [nusanergy.web.id](https://nusanergy.web.id) | `In Development` — Renewable energy & system architecture platform; adopting the dual-access web + standalone 3D simulation standard. |
+| **Nusanergy — 3D Renewable Energy Platform** | [Live · nusanergy.web.id](https://nusanergy.web.id) · [3D Sim](https://nusanergy.web.id/simulation.html) · `Private Repo` | `In Development` — Interactive 3D EBT/PLTS/PLTB/PLTA/PLTP simulation and literacy platform adopting the dual-entry web + standalone /simulation.html architecture. |
 
-#### `LAB` Experimental — Design, AI & Simulation Lab
-| Project | Full Repository | Standalone 3D Access | Focus |
-| :--- | :--- | :--- | :--- |
-| **Allvash — Design Simulation Architecture** | [allvash-design-simulation](https://github.com/WBWijaya/allvash-design-simulation) | [3D Silicon Chip Lab Docs](https://github.com/WBWijaya/allvash-design-simulation/tree/main/simulations/3d-chip-lab) | `Experimental` — Semiconductor brand showcase, AI-assisted modern editorial web craft, and photorealistic 5-tier Flip-Chip BGA 3D simulator (`index.html` + standalone `/simulation.html`). |
+#### `LAB` Experimental — Design, AI & 3D Lab
+| Project | Access | Scope & Status |
+| :--- | :--- | :--- |
+| **Allvash — Design Simulation Architecture** | [Live · allvash.vercel.app](https://allvash.vercel.app/) · [3D Sim](https://allvash.vercel.app/simulation.html) · [Repo](https://github.com/WBWijaya/allvash-design-simulation) · [3D Docs](https://github.com/WBWijaya/allvash-design-simulation/tree/main/simulations/3d-chip-lab) | `Experimental` — Semiconductor brand showcase, AI-assisted Swiss-editorial motion craft, and photorealistic 5-tier Flip-Chip BGA 3D simulator. |
+| **Power & IoT Engineering Lab** | [Repo](https://github.com/WBWijaya/power-iot-learning-lab) | `Active Study Lab` — Structured open-source engineering lab for power system analysis, Solar PV (EBT), and IoT metering benchmarks. |
+
+<sub>Auto-synced from <code>projects.manifest.json</code> + GitHub Public API · Indexed entries: <code>5</code> · Public project repos: <code>2</code></sub>
+<!-- AUTO-SYNC:PROJECTS:END -->
 
 ---
 
-### `03` Simulation Architecture & Reference Index
+### `03` 3D Simulation Architecture (Dual-Entry Standard)
 
-Repositories containing interactive 3D engineering or hardware simulations follow a dual-entry layout so the unified website and the standalone simulation remain independently accessible:
+Interactive engineering and hardware simulation repositories follow a **4-layer Dual-Entry Architecture**. The main website keeps editorial storytelling and simulation unified, while the 3D engine stays independently accessible and technically documented:
+
+```text
+  [ Layer 1: Unified Website ]       /index.html ──> src/main.jsx
+          │                          Editorial overview, brand context & embedded 3D preview
+          ▼
+  [ Layer 2: Standalone Entry ]      /simulation.html ──> src/simulation-main.jsx
+          │                          Direct isolated 3D lab viewport (zero editorial clutter)
+          ▼
+  [ Layer 3: Module Docs ]           simulations/<module>/README.md
+          │                          Physical stack, governing equations, camera presets & controls
+          ▼
+  [ Layer 4: PBR / WebGL Engine ]    Three.js + React Three Fiber
+                                     PMREMGenerator + RoomEnvironment + Procedural CanvasTextures
+```
 
 ```text
 repository/
-├── index.html                    # Unified website (editorial + embedded simulation)
-├── simulation.html               # Standalone direct entry for the 3D simulation
-├── simulations/<module>/
-│   └── README.md                 # Dedicated 3D architecture, physics & controls docs
+├── index.html                        # Layer 1 — Full site (editorial + integrated lab)
+├── simulation.html                   # Layer 2 — Standalone 3D simulation entry point
+├── simulations/<module>/README.md    # Layer 3 — Dedicated physics & 3D architecture docs
 └── src/
-    ├── main.jsx                  # Full-site bootstrap
-    └── simulation-main.jsx       # Standalone simulation bootstrap
+    ├── main.jsx                      # Full-site bootstrap
+    ├── simulation-main.jsx           # Standalone 3D simulator bootstrap
+    └── components/three/             # Layer 4 — PBR lighting, meshes & WebGL error boundary
 ```
 
-#### Open-Source Reference Index (`power-iot-learning-lab`)
+---
+
+### `04` Design Philosophy & Visual Direction
+
+Every digital interface and engineering simulator follows a strict **anti-slop monochrome standard**:
+
+- **Monochrome Swiss-Editorial Grid:** Disciplined black, cleanroom white (`#F4F4F2`), carbon (`#141414`), and hairline borders (`1px`) — no neon gradients or decorative bloat.
+- **Typographic Precision:** Crisp display headlines paired with tabular-numeral monospaced telemetry (`Poppins` · `Inter` · `JetBrains Mono`) and intact descender clearances.
+- **Purposeful Scroll Choreography:** Smooth wheel interpolation (`Lenis`) bound directly to `GSAP ScrollTrigger` (`scrub`) for scroll-linked zoom, parallax, and directional drift.
+- **Photorealistic PBR 3D:** Physically grounded `RoomEnvironment` reflections, `ACESFilmicToneMapping`, and high-resolution procedural `CanvasTexture`s over toy-like primitives.
+
+| Surface / Brand | Visual Direction & Motion Focus | Live Access |
+| :--- | :--- | :--- |
+| **Personal Hub** | Minimalist monochrome portfolio, CV archive, and engineering notebook | [wbwijaya.my.id](https://wbwijaya.my.id) |
+| **Allvash** | Cleanroom semiconductor showcase, 11-board bento grid, and 5-tier Flip-Chip BGA 3D lab | [allvash.vercel.app](https://allvash.vercel.app/) |
+| **Nusanergy** | Editorial clean-energy architecture with interactive 3D PLTS/PLTB/PLTA/PLTP lab | [nusanergy.web.id](https://nusanergy.web.id) |
+| **Aksi Rasa** | High-contrast editorial QR feedback workflow with Gemini AI insight synthesis | [aksirasa.netlify.app](https://aksirasa.netlify.app/) |
+
+---
+
+### `05` Open-Source Reference Index & Auto-Sync
 
 | Track | Reference Repositories | Study Objective |
 | :--- | :--- | :--- |
 | **Power Systems** | [pandapower](https://github.com/e2nIEE/pandapower) · [PyPSA](https://github.com/PyPSA/PyPSA) · [VeraGrid](https://github.com/SanPen/VeraGrid) | Python-based power flow, contingency, and network modeling alongside ETAP/PSIM |
 | **Solar PV / EBT** | [pvlib-python](https://github.com/pvlib/pvlib-python) · [NREL SAM](https://github.com/NREL/SAM) | Solar irradiance, PV array performance modeling, and yield simulation |
 | **IoT & Metering** | [OpenEnergyMonitor](https://github.com/openenergymonitor/EmonLib) · [ESPHome](https://github.com/esphome/esphome) | Real-time current/voltage sensing, telemetry pipelines, and low-voltage monitoring |
+
+> **Automated Profile Sync:** Section `02` is maintained via [`projects.manifest.json`](./projects.manifest.json), [`scripts/sync-profile.mjs`](./scripts/sync-profile.mjs), and [`.github/workflows/sync-profile.yml`](./.github/workflows/sync-profile.yml) (daily schedule + manifest push + manual dispatch), keeping public repositories synchronized without exposing private repositories.
 
 ---
 
