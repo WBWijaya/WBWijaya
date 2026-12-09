@@ -1,45 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Wisnu Budi Wijaya - Power Systems, Renewable Energy, and IoT R&amp;D">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" role="img" aria-label="Wisnu Budi Wijaya - Electrical Engineering, Power Systems, Renewable Energy, IoT & 3D Simulation">
   <defs>
-    <pattern id="grid-light" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#0A0A0A" stroke-opacity="0.05" stroke-width="1"/>
+    <pattern id="h-grid-l" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EAEAE6" stroke-width="0.8"/>
     </pattern>
-    <linearGradient id="fade-light" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.85"/>
-    </linearGradient>
   </defs>
+  <rect width="1200" height="260" rx="10" fill="#F8F8F6" stroke="#D8D8D3" stroke-width="1"/>
+  <rect width="1200" height="260" rx="10" fill="url(#h-grid-l)"/>
 
-  <!-- Base Container -->
-  <rect x="0.5" y="0.5" width="899" height="219" rx="10" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1"/>
-  <rect x="1" y="1" width="898" height="218" rx="9" fill="url(#grid-light)"/>
-
-  <!-- Subtle 3-Phase AC Sine Wave Motif (Right Side) -->
-  <g fill="none" stroke-linecap="round">
-    <path d="M 520 112 C 560 54, 600 54, 640 112 C 680 170, 720 170, 760 112 C 800 54, 840 54, 880 112" stroke="#0A0A0A" stroke-opacity="0.22" stroke-width="1.4"/>
-    <path d="M 520 112 C 560 170, 600 170, 640 112 C 680 54, 720 54, 760 112 C 800 170, 840 170, 880 112" stroke="#0A0A0A" stroke-opacity="0.11" stroke-width="1.1"/>
-    <path d="M 520 112 Q 580 82, 640 112 T 760 112 T 880 112" stroke="#0A0A0A" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="4 4"/>
-    <line x1="510" y1="112" x2="882" y2="112" stroke="#0A0A0A" stroke-opacity="0.08" stroke-width="1"/>
-    <circle cx="640" cy="112" r="3" fill="#0A0A0A" fill-opacity="0.45"/>
-    <circle cx="760" cy="112" r="3" fill="#0A0A0A" fill-opacity="0.45"/>
+  <!-- Subtle electrical busbar / circuit schematic accent on right -->
+  <g stroke="#C6C8CE" stroke-width="1.2" fill="none">
+    <line x1="860" y1="54" x2="1156" y2="54"/>
+    <line x1="900" y1="54" x2="900" y2="112"/>
+    <line x1="990" y1="54" x2="990" y2="142"/>
+    <line x1="1080" y1="54" x2="1080" y2="112"/>
+    <circle cx="900" cy="128" r="16"/>
+    <circle cx="900" cy="144" r="16"/>
+    <rect x="974" y="142" width="32" height="32" rx="4"/>
+    <line x1="982" y1="158" x2="998" y2="158"/>
+    <line x1="990" y1="150" x2="990" y2="166"/>
+    <circle cx="1080" cy="128" r="16"/>
+    <path d="M 1070 128 Q 1075 118 1080 128 T 1090 128" stroke="#6E737D"/>
+    <line x1="900" y1="160" x2="900" y2="206"/>
+    <line x1="990" y1="174" x2="990" y2="206"/>
+    <line x1="1080" y1="144" x2="1080" y2="206"/>
+    <line x1="860" y1="206" x2="1156" y2="206" stroke="#8C9099" stroke-width="1.6"/>
   </g>
-  <rect x="510" y="1" width="389" height="218" rx="9" fill="url(#fade-light)"/>
+  <g fill="#141414">
+    <circle cx="900" cy="54" r="2.8"/>
+    <circle cx="990" cy="54" r="2.8"/>
+    <circle cx="1080" cy="54" r="2.8"/>
+    <circle cx="900" cy="206" r="2.8"/>
+    <circle cx="990" cy="206" r="2.8"/>
+    <circle cx="1080" cy="206" r="2.8"/>
+  </g>
+  <text x="1156" y="42" text-anchor="end" fill="#6E7178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">HV / EBT / IOT / 3D SCHEMATIC</text>
+  <text x="1156" y="224" text-anchor="end" fill="#6E7178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4">BUS-01 // 20kV - LV TELEMETRY</text>
 
-  <!-- Top Micro Label -->
-  <rect x="40" y="34" width="322" height="24" rx="12" fill="#F5F5F5" stroke="#E5E5E5" stroke-width="1"/>
-  <circle cx="56" cy="46" r="3" fill="#0A0A0A"/>
-  <text x="68" y="50" fill="#525252" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.2">ELECTRICAL ENGINEERING // R&amp;D</text>
+  <!-- Left editorial typography -->
+  <text x="44" y="48" fill="#5D6068" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2.2">ELECTRICAL ENGINEERING - POWER, EBT, IOT &amp; AI SYSTEMS</text>
+  <text x="44" y="114" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Wisnu Budi Wijaya</text>
+  <text x="44" y="150" fill="#464950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="400">Universitas Mulawarman (GPA 3.59/4.00) - Computing Lab Assistant - East Kalimantan, ID</text>
 
-  <!-- Main Name -->
-  <text x="40" y="114" fill="#0A0A0A" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2">Wisnu Budi Wijaya</text>
+  <!-- Crisp monochrome spec pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+    <rect x="44" y="178" width="152" height="30" rx="4" fill="#FFFFFF" stroke="#D1D1CC" stroke-width="1"/>
+    <text x="120" y="197" text-anchor="middle" fill="#141414">POWER &amp; HV</text>
 
-  <!-- Subtitle -->
-  <text x="40" y="144" fill="#525252" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" letter-spacing="0.1">Power Analysis  ·  High &amp; Low Voltage  ·  Renewable Energy (PV)  ·  IoT</text>
+    <rect x="208" y="178" width="160" height="30" rx="4" fill="#FFFFFF" stroke="#D1D1CC" stroke-width="1"/>
+    <text x="288" y="197" text-anchor="middle" fill="#141414">SOLAR PV / EBT</text>
 
-  <!-- Bottom Hairline & Metadata -->
-  <line x1="40" y1="170" x2="860" y2="170" stroke="#EBEBEB" stroke-width="1"/>
-  <text x="40" y="194" fill="#525252" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">wbwijaya.my.id</text>
-  <text x="168" y="194" fill="#D4D4D4" font-family="ui-monospace, monospace" font-size="11">/</text>
-  <text x="184" y="194" fill="#525252" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">nusanergy.web.id</text>
-  <text x="860" y="194" text-anchor="end" fill="#A3A3A3" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">GITHUB.COM/WBWIJAYA</text>
+    <rect x="380" y="178" width="152" height="30" rx="4" fill="#FFFFFF" stroke="#D1D1CC" stroke-width="1"/>
+    <text x="456" y="197" text-anchor="middle" fill="#141414">IOT &amp; LV R&amp;D</text>
+
+    <rect x="544" y="178" width="218" height="30" rx="4" fill="#141414"/>
+    <text x="653" y="197" text-anchor="middle" fill="#FFFFFF" font-weight="700">GOOGLE AI x EKRAF RI</text>
+  </g>
 </svg>
