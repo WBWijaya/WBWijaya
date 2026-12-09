@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="3D Simulation Dual-Entry Architecture">
+  <defs>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#EAEAE7" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="220" rx="8" fill="#F8F8F6" stroke="#D9D9D5" stroke-width="1"/>
+  <rect width="1200" height="220" rx="8" fill="url(#grid-light)" opacity="0.9"/>
+
+  <!-- Top technical ruler -->
+  <text x="28" y="28" fill="#6B6E75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8">DUAL-ENTRY 3D ARCHITECTURE / STANDARD LAYOUT</text>
+  <text x="1172" y="28" text-anchor="end" fill="#6B6E75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4">SYS.03</text>
+  <line x1="28" y1="40" x2="1172" y2="40" stroke="#DFDFDB" stroke-width="1"/>
+
+  <!-- Node 1: Unified Website -->
+  <rect x="28" y="64" width="245" height="122" rx="6" fill="#FFFFFF" stroke="#D1D1CC" stroke-width="1"/>
+  <text x="46" y="88" fill="#6E7178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">01 / MAIN ENTRY</text>
+  <text x="46" y="114" fill="#141414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">Unified Website</text>
+  <text x="46" y="138" fill="#4A4D52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">index.html</text>
+  <text x="46" y="160" fill="#6E7178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Editorial UI + embedded 3D</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="273" y1="125" x2="319" y2="125" stroke="#8C9099" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <polygon points="319,121 327,125 319,129" fill="#5A5D64"/>
+
+  <!-- Node 2: Standalone 3D Entry -->
+  <rect x="327" y="64" width="245" height="122" rx="6" fill="#141414" stroke="#141414" stroke-width="1.2"/>
+  <text x="345" y="88" fill="#B5B8BF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">02 / DIRECT LAB</text>
+  <text x="345" y="114" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">Standalone 3D Sim</text>
+  <text x="345" y="138" fill="#E4E5E9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">/simulation.html</text>
+  <text x="345" y="160" fill="#B5B8BF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Direct access without landing</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="572" y1="125" x2="618" y2="125" stroke="#8C9099" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <polygon points="618,121 626,125 618,129" fill="#5A5D64"/>
+
+  <!-- Node 3: Module Docs -->
+  <rect x="626" y="64" width="245" height="122" rx="6" fill="#FFFFFF" stroke="#D1D1CC" stroke-width="1"/>
+  <text x="644" y="88" fill="#6E7178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">03 / DOCUMENTATION</text>
+  <text x="644" y="114" fill="#141414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">Simulation Module</text>
+  <text x="644" y="138" fill="#4A4D52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">simulations/&lt;name&gt;/</text>
+  <text x="644" y="160" fill="#6E7178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Physics, controls &amp; specs</text>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="871" y1="125" x2="917" y2="125" stroke="#8C9099" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <polygon points="917,121 925,125 917,129" fill="#5A5D64"/>
+
+  <!-- Node 4: WebGL PBR Engine -->
+  <rect x="925" y="64" width="247" height="122" rx="6" fill="#FFFFFF" stroke="#D1D1CC" stroke-width="1"/>
+  <text x="943" y="88" fill="#6E7178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">04 / RENDER CORE</text>
+  <text x="943" y="114" fill="#141414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">WebGL PBR Engine</text>
+  <text x="943" y="138" fill="#4A4D52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Three.js + RoomEnv</text>
+  <text x="943" y="160" fill="#6E7178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Live telemetry &amp; presets</text>
+</svg>

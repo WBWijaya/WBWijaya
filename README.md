@@ -1,73 +1,140 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Wisnu Budi Wijaya — Electrical Engineering, Power Systems, Renewable Energy, and 3D Simulation" src="./assets/header-dark.svg" width="100%" />
+  <img alt="Wisnu Budi Wijaya - Electrical Engineering, Power Systems, Renewable Energy, and 3D Simulation" src="./assets/header-dark.svg" width="100%" />
 </picture>
 
 <br />
 
-Electrical Engineering student at **Universitas Mulawarman** (`GPA 3.59/4.00` · Computing Lab Assistant).
+Electrical Engineering student at **Universitas Mulawarman** (`GPA 3.59/4.00` - Computing Lab Assistant).
 Building **Power & Renewable Energy systems**, **IoT instrumentation**, **AI web products**, and **interactive 3D simulations**.
 
-[Portfolio & CV](https://wbwijaya.my.id/portfolio) &nbsp;·&nbsp; [Personal Hub](https://wbwijaya.my.id) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/wbwijaya/) &nbsp;·&nbsp; [Email](mailto:wbwijaya12@gmail.com)
+[Portfolio & CV](https://wbwijaya.my.id/portfolio) &nbsp;&middot;&nbsp; [Personal Hub](https://wbwijaya.my.id) &nbsp;&middot;&nbsp; [LinkedIn](https://www.linkedin.com/in/wbwijaya/) &nbsp;&middot;&nbsp; [Email](mailto:wbwijaya12@gmail.com)
 
----
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
 
 ### `01` Focus & Credentials
 
-| Area | Scope | Tools |
-| :--- | :--- | :--- |
-| **Power & High Voltage** | Load flow, short-circuit, protection, building electrical design | `ETAP` `PSIM` `AutoCAD` `Python` |
-| **Renewable Energy (EBT)** | Solar PV sizing, irradiance modeling, clean energy simulation | `pvlib` `PyPSA` `pandapower` |
-| **Low Voltage & IoT** | Energy metering, telemetry pipelines, embedded R&D | `ESP32` `MQTT` `Modbus` `C/C++` |
-| **Web, AI & 3D Lab** | Monochrome editorial UI, Gemini AI apps, WebGL 3D simulators | `React` `Three.js` `GSAP` `Gemini` |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="22%">Area</th>
+      <th align="left" width="48%">Scope</th>
+      <th align="left" width="30%">Tools</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Power &amp; High Voltage</strong></td>
+      <td>Load flow, short-circuit, protection, building electrical design</td>
+      <td><code>ETAP</code> <code>PSIM</code> <code>AutoCAD</code> <code>Python</code></td>
+    </tr>
+    <tr>
+      <td><strong>Renewable Energy (EBT)</strong></td>
+      <td>Solar PV sizing, irradiance modeling, clean energy simulation</td>
+      <td><code>pvlib</code> <code>PyPSA</code> <code>pandapower</code></td>
+    </tr>
+    <tr>
+      <td><strong>Low Voltage &amp; IoT</strong></td>
+      <td>Energy metering, telemetry pipelines, embedded R&amp;D</td>
+      <td><code>ESP32</code> <code>MQTT</code> <code>Modbus</code> <code>C/C++</code></td>
+    </tr>
+    <tr>
+      <td><strong>Web, AI &amp; 3D Lab</strong></td>
+      <td>Monochrome editorial UI, Gemini AI apps, WebGL 3D simulators</td>
+      <td><code>React</code> <code>Three.js</code> <code>GSAP</code> <code>Gemini</code></td>
+    </tr>
+  </tbody>
+</table>
 
-> **Credentials:** B.Eng. Electrical Engineering, Universitas Mulawarman (2022–Present) · **Google AI Professional Certificate** (`Ekraf RI`)
+> **Credentials:** B.Eng. Electrical Engineering, Universitas Mulawarman (2022-Present) - **Google AI Professional Certificate** (`Ekraf RI`)
 
----
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
 
 ### `02` Projects
 
 <!-- AUTO-SYNC:PROJECTS:START -->
-#### `LIVE` Primary Production
-| Project | Access | Scope & Status |
-| :--- | :--- | :--- |
-| **Personal Hub & Portfolio** | [Live · wbwijaya.my.id](https://wbwijaya.my.id) · `Private Repo` | `Production` — Minimalist personal website, CV hub, Second Brain, and Financial Hub. |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="18%">Project</th>
+      <th align="left" width="15%">Status</th>
+      <th align="left" width="24%">Access</th>
+      <th align="left" width="43%">Scope</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Personal Hub</strong></td>
+      <td><code>Production</code></td>
+      <td><a href="https://wbwijaya.my.id">wbwijaya.my.id</a></td>
+      <td>Personal website, CV portfolio, Second Brain, and Financial Hub.</td>
+    </tr>
+    <tr>
+      <td><strong>Aksi Rasa</strong></td>
+      <td><code>Capstone</code></td>
+      <td><a href="https://aksirasa.vercel.app">aksirasa.vercel.app</a></td>
+      <td>QR customer feedback platform with Gemini AI triage and PDF/Excel reports.<br /><sub>Google AI Professional Certificate x Ekraf RI</sub></td>
+    </tr>
+    <tr>
+      <td><strong>Nusanergy</strong></td>
+      <td><code>In Development</code></td>
+      <td><a href="https://nusanergy.web.id">nusanergy.web.id</a><br /><a href="https://nusanergy.web.id/simulation.html">3D Sim</a></td>
+      <td>Renewable energy literacy platform and 3D power plant simulator (PLTS, PLTB, PLTA, PLTP).</td>
+    </tr>
+    <tr>
+      <td><strong>Allvash</strong></td>
+      <td><code>Experimental</code></td>
+      <td><a href="https://allvash.vercel.app">allvash.vercel.app</a><br /><a href="https://allvash.vercel.app/simulation.html">3D Sim</a> &middot; <a href="https://github.com/WBWijaya/allvash-design-simulation-v1.0">Repo</a> &middot; <a href="https://github.com/WBWijaya/allvash-design-simulation-v1.0/tree/main/simulations/3d-chip-lab">3D Docs</a></td>
+      <td>Semiconductor brand showcase, scroll choreography, and 5-tier 3D Flip-Chip BGA simulator.</td>
+    </tr>
+    <tr>
+      <td><strong>Power &amp; IoT Lab</strong></td>
+      <td><code>Study Lab</code></td>
+      <td><a href="https://github.com/WBWijaya/power-iot-learning-lab">Repository</a></td>
+      <td>Open-source engineering lab for power system analysis, Solar PV (EBT), and IoT metering.</td>
+    </tr>
+  </tbody>
+</table>
 
-#### `CERT` Certified AI Capstone (Live Demo)
-| Project | Access | Scope & Status |
-| :--- | :--- | :--- |
-| **Aksi Rasa** | [Live · aksirasa.vercel.app](https://aksirasa.vercel.app) · `Private Repo` | `Live Demo` — QR customer feedback platform with Gemini AI triage and PDF/Excel reports. (`Google AI Professional Certificate × Ekraf RI`) |
-
-#### `DEV` In Development
-| Project | Access | Scope & Status |
-| :--- | :--- | :--- |
-| **Nusanergy** | [Live · nusanergy.web.id](https://nusanergy.web.id) · [3D Sim](https://nusanergy.web.id/simulation.html) · `Private Repo` | `In Development` — Bilingual renewable energy literacy platform and 3D power plant simulator (PLTS, PLTB, PLTA, PLTP). |
-
-#### `LAB` Experimental — Design, AI & 3D Lab
-| Project | Access | Scope & Status |
-| :--- | :--- | :--- |
-| **Allvash — Design Simulation Architecture** | [Live · allvash.vercel.app](https://allvash.vercel.app) · [3D Sim](https://allvash.vercel.app/simulation.html) · [Repo](https://github.com/WBWijaya/allvash-design-simulation-v1.0) · [3D Docs](https://github.com/WBWijaya/allvash-design-simulation-v1.0/tree/main/simulations/3d-chip-lab) | `Experimental` — Semiconductor brand showcase, scroll motion craft, and 5-tier 3D Flip-Chip BGA simulator. |
-| **Power & IoT Engineering Lab** | [Repo](https://github.com/WBWijaya/power-iot-learning-lab) | `Study Lab` — Open-source benchmarks for power system analysis, Solar PV (EBT), and IoT metering. |
-
-<sub>Auto-synced from <code>projects.manifest.json</code> + GitHub Public API · Indexed entries: <code>5</code> · Public project repos: <code>2</code></sub>
+<sub>Auto-synced from <code>projects.manifest.json</code> + GitHub API - 5 projects indexed (2 public repos)</sub>
 <!-- AUTO-SYNC:PROJECTS:END -->
 
----
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
 
 ### `03` 3D Simulation Standard
 
-Every project with a 3D simulator separates direct lab access from the main site:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sim-architecture-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sim-architecture-light.svg" />
+  <img alt="3D Simulation Dual-Entry Architecture" src="./assets/sim-architecture-dark.svg" width="100%" />
+</picture>
 
-```text
-repository/
-├── index.html                    # Full website (editorial + embedded 3D)
-├── simulation.html               # Direct standalone 3D simulation entry
-└── simulations/<module>/
-    └── README.md                 # Physics, controls & WebGL architecture
-```
+<br />
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
 
 ### `04` Design Direction
 
@@ -75,10 +142,10 @@ repository/
 
 - **Visual System:** Monochrome Swiss-editorial grid, strict hierarchy, clean whitespace.
 - **Motion:** Controlled scroll choreography (`Lenis` + `GSAP ScrollTrigger`) and physically based 3D (`Three.js` PBR).
-- **Selected Visual Work:** [Personal Hub](https://wbwijaya.my.id) · [Allvash](https://allvash.vercel.app) · [Nusanergy](https://nusanergy.web.id) · [Aksi Rasa](https://aksirasa.vercel.app)
+- **Selected Work:** [wbwijaya.my.id](https://wbwijaya.my.id) &middot; [allvash.vercel.app](https://allvash.vercel.app) &middot; [nusanergy.web.id](https://nusanergy.web.id) &middot; [aksirasa.vercel.app](https://aksirasa.vercel.app)
 
----
+<br />
 
 <p align="right">
-  <sub>Minimalist monochrome profile · Auto-synced via GitHub Actions · <a href="https://wbwijaya.my.id">wbwijaya.my.id</a></sub>
+  <sub>Minimalist monochrome profile - Auto-synced via GitHub Actions - <a href="https://wbwijaya.my.id">wbwijaya.my.id</a></sub>
 </p>

@@ -8,7 +8,7 @@
   "projects": [
     {
       "slug": "personal-hub",
-      "name": "Personal Hub & Portfolio",
+      "name": "Personal Hub",
       "category": "LIVE",
       "status": "Production",
       "repo": null,
@@ -16,14 +16,14 @@
       "liveUrl": "https://wbwijaya.my.id",
       "standaloneSimUrl": null,
       "standaloneSimDocs": null,
-      "summary": "Minimalist personal website, CV hub, Second Brain, and Financial Hub."
+      "summary": "Personal website, CV portfolio, Second Brain, and Financial Hub."
     },
     {
       "slug": "aksi-rasa",
       "name": "Aksi Rasa",
       "category": "CERT",
-      "status": "Live Demo",
-      "program": "Google AI Professional Certificate × Ekraf RI",
+      "status": "Capstone",
+      "program": "Google AI Professional Certificate x Ekraf RI",
       "repo": null,
       "visibility": "private",
       "liveUrl": "https://aksirasa.vercel.app",
@@ -41,11 +41,11 @@
       "liveUrl": "https://nusanergy.web.id",
       "standaloneSimUrl": "https://nusanergy.web.id/simulation.html",
       "standaloneSimDocs": null,
-      "summary": "Bilingual renewable energy literacy platform and 3D power plant simulator (PLTS, PLTB, PLTA, PLTP)."
+      "summary": "Renewable energy literacy platform and 3D power plant simulator (PLTS, PLTB, PLTA, PLTP)."
     },
     {
       "slug": "allvash-design-simulation-v1.0",
-      "name": "Allvash — Design Simulation Architecture",
+      "name": "Allvash",
       "category": "LAB",
       "status": "Experimental",
       "repo": "WBWijaya/allvash-design-simulation-v1.0",
@@ -53,11 +53,11 @@
       "liveUrl": "https://allvash.vercel.app",
       "standaloneSimUrl": "https://allvash.vercel.app/simulation.html",
       "standaloneSimDocs": "https://github.com/WBWijaya/allvash-design-simulation-v1.0/tree/main/simulations/3d-chip-lab",
-      "summary": "Semiconductor brand showcase, scroll motion craft, and 5-tier 3D Flip-Chip BGA simulator."
+      "summary": "Semiconductor brand showcase, scroll choreography, and 5-tier 3D Flip-Chip BGA simulator."
     },
     {
       "slug": "power-iot-learning-lab",
-      "name": "Power & IoT Engineering Lab",
+      "name": "Power & IoT Lab",
       "category": "LAB",
       "status": "Study Lab",
       "repo": "WBWijaya/power-iot-learning-lab",
@@ -65,7 +65,7 @@
       "liveUrl": null,
       "standaloneSimUrl": null,
       "standaloneSimDocs": null,
-      "summary": "Open-source benchmarks for power system analysis, Solar PV (EBT), and IoT metering."
+      "summary": "Open-source engineering lab for power system analysis, Solar PV (EBT), and IoT metering."
     }
   ]
 }

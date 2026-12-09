@@ -2,7 +2,7 @@
 /**
  * Zero-dependency GitHub Profile Auto-Sync script.
  * Reads projects.manifest.json + fetches public repositories from GitHub API,
- * then deterministically updates the AUTO-SYNC:PROJECTS block in README.md.
+ * then deterministically renders a single proportional HTML table into README.md.
  */
 
 import fs from 'node:fs';
@@ -43,8 +43,14 @@ async function fetchPublicRepos(owner) {
   }
 }
 
-function escapeCell(value) {
-  return String(value ?? '').replace(/\|/g, '\\|').replace(/\r?\n/g, ' ').trim();
+function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/\r?\n/g, ' ')
+    .trim();
 }
 
 function formatHost(url) {
@@ -55,49 +61,35 @@ function formatHost(url) {
   }
 }
 
-function buildAccessLinks(project, publicRepoMap) {
-  const links = [];
+function buildAccessCell(project, publicRepoMap) {
+  const lines = [];
 
   if (project.liveUrl) {
-    links.push(`[Live · ${formatHost(project.liveUrl)}](${project.liveUrl})`);
-  }
-
-  if (project.standaloneSimUrl) {
-    links.push(`[3D Sim](${project.standaloneSimUrl})`);
-  }
-
-  if (project.visibility === 'public' && project.repo) {
+    lines.push(`<a href="${escapeHtml(project.liveUrl)}">${escapeHtml(formatHost(project.liveUrl))}</a>`);
+  } else if (project.visibility === 'public' && project.repo) {
     const repoMeta = publicRepoMap.get(project.repo.toLowerCase());
     const repoUrl = repoMeta?.html_url || `https://github.com/${project.repo}`;
-    links.push(`[Repo](${repoUrl})`);
-  } else if (project.visibility === 'private') {
-    links.push('`Private Repo`');
+    lines.push(`<a href="${escapeHtml(repoUrl)}">Repository</a>`);
   }
 
+  const subLinks = [];
+  if (project.standaloneSimUrl) {
+    subLinks.push(`<a href="${escapeHtml(project.standaloneSimUrl)}">3D Sim</a>`);
+  }
+  if (project.liveUrl && project.visibility === 'public' && project.repo) {
+    const repoMeta = publicRepoMap.get(project.repo.toLowerCase());
+    const repoUrl = repoMeta?.html_url || `https://github.com/${project.repo}`;
+    subLinks.push(`<a href="${escapeHtml(repoUrl)}">Repo</a>`);
+  }
   if (project.standaloneSimDocs) {
-    links.push(`[3D Docs](${project.standaloneSimDocs})`);
+    subLinks.push(`<a href="${escapeHtml(project.standaloneSimDocs)}">3D Docs</a>`);
   }
 
-  return links.join(' · ');
-}
-
-function renderSectionTable(title, projects, publicRepoMap) {
-  if (projects.length === 0) return '';
-  const lines = [
-    title,
-    '| Project | Access | Scope & Status |',
-    '| :--- | :--- | :--- |',
-  ];
-
-  for (const p of projects) {
-    const access = buildAccessLinks(p, publicRepoMap);
-    const desc = p.program
-      ? `\`${p.status}\` — ${escapeCell(p.summary)} (\`${escapeCell(p.program)}\`)`
-      : `\`${p.status}\` — ${escapeCell(p.summary)}`;
-    lines.push(`| **${escapeCell(p.name)}** | ${access} | ${desc} |`);
+  if (subLinks.length > 0) {
+    lines.push(subLinks.join(' &middot; '));
   }
 
-  return lines.join('\n');
+  return lines.join('<br />');
 }
 
 function renderAutoSyncBlock(manifest, publicRepos) {
@@ -114,52 +106,73 @@ function renderAutoSyncBlock(manifest, publicRepos) {
       .map((p) => p.repo.toLowerCase())
   );
 
-  const groups = {
-    LIVE: manifest.projects.filter((p) => p.category === 'LIVE'),
-    CERT: manifest.projects.filter((p) => p.category === 'CERT'),
-    DEV: manifest.projects.filter((p) => p.category === 'DEV'),
-    LAB: manifest.projects.filter((p) => p.category === 'LAB'),
-  };
-
   const discoveredRepos = publicRepos.filter((repo) => {
     const shortName = repo.name.toLowerCase();
     const fullName = repo.full_name.toLowerCase();
     return !ignoredSet.has(shortName) && !manifestRepoSet.has(fullName);
   });
 
-  const sections = [
-    renderSectionTable('#### `LIVE` Primary Production', groups.LIVE, publicRepoMap),
-    renderSectionTable('#### `CERT` Certified AI Capstone (Live Demo)', groups.CERT, publicRepoMap),
-    renderSectionTable('#### `DEV` In Development', groups.DEV, publicRepoMap),
-    renderSectionTable('#### `LAB` Experimental — Design, AI & 3D Lab', groups.LAB, publicRepoMap),
-  ].filter(Boolean);
+  const rows = [];
 
-  if (discoveredRepos.length > 0) {
-    const autoLines = [
-      '#### `AUTO` Newly Discovered Public Repositories',
-      '| Repository | Access | Description |',
-      '| :--- | :--- | :--- |',
-    ];
-    for (const repo of discoveredRepos) {
-      const accessParts = [`[Repo](${repo.html_url})`];
-      if (repo.homepage) {
-        accessParts.unshift(`[Live · ${formatHost(repo.homepage)}](${repo.homepage})`);
-      }
-      const desc = repo.description ? escapeCell(repo.description) : 'Public repository indexed via GitHub API.';
-      autoLines.push(`| **${escapeCell(repo.name)}** | ${accessParts.join(' · ')} | \`Public\` — ${desc} |`);
+  for (const p of manifest.projects) {
+    const access = buildAccessCell(p, publicRepoMap);
+    const scope = p.program
+      ? `${escapeHtml(p.summary)}<br /><sub>${escapeHtml(p.program)}</sub>`
+      : escapeHtml(p.summary);
+    rows.push(
+      `    <tr>\n` +
+      `      <td><strong>${escapeHtml(p.name)}</strong></td>\n` +
+      `      <td><code>${escapeHtml(p.status)}</code></td>\n` +
+      `      <td>${access}</td>\n` +
+      `      <td>${scope}</td>\n` +
+      `    </tr>`
+    );
+  }
+
+  for (const repo of discoveredRepos) {
+    const links = [];
+    if (repo.homepage) {
+      links.push(`<a href="${escapeHtml(repo.homepage)}">${escapeHtml(formatHost(repo.homepage))}</a>`);
+      links.push(`<a href="${escapeHtml(repo.html_url)}">Repo</a>`);
+    } else {
+      links.push(`<a href="${escapeHtml(repo.html_url)}">Repository</a>`);
     }
-    sections.push(autoLines.join('\n'));
+    const desc = repo.description
+      ? escapeHtml(repo.description)
+      : 'Public repository indexed via GitHub API.';
+    rows.push(
+      `    <tr>\n` +
+      `      <td><strong>${escapeHtml(repo.name)}</strong></td>\n` +
+      `      <td><code>Public</code></td>\n` +
+      `      <td>${links.join('<br />')}</td>\n` +
+      `      <td>${desc}</td>\n` +
+      `    </tr>`
+    );
   }
 
   const publicCount = publicRepos.filter((r) => !ignoredSet.has(r.name.toLowerCase())).length;
   const manifestPublicCount = manifest.projects.filter((p) => p.visibility === 'public').length;
   const indexedPublic = publicRepos.length > 0 ? publicCount : manifestPublicCount;
 
-  sections.push(
-    `<sub>Auto-synced from <code>projects.manifest.json</code> + GitHub Public API · Indexed entries: <code>${manifest.projects.length}</code> · Public project repos: <code>${indexedPublic}</code></sub>`
-  );
+  const tableHtml = [
+    '<table width="100%">',
+    '  <thead>',
+    '    <tr>',
+    '      <th align="left" width="18%">Project</th>',
+    '      <th align="left" width="15%">Status</th>',
+    '      <th align="left" width="24%">Access</th>',
+    '      <th align="left" width="43%">Scope</th>',
+    '    </tr>',
+    '  </thead>',
+    '  <tbody>',
+    ...rows,
+    '  </tbody>',
+    '</table>',
+    '',
+    `<sub>Auto-synced from <code>projects.manifest.json</code> + GitHub API - ${manifest.projects.length + discoveredRepos.length} projects indexed (${indexedPublic} public repos)</sub>`,
+  ].join('\n');
 
-  return `${START_MARKER}\n${sections.join('\n\n')}\n${END_MARKER}`;
+  return `${START_MARKER}\n${tableHtml}\n${END_MARKER}`;
 }
 
 async function main() {
