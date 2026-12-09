@@ -7,63 +7,53 @@
 <br />
 
 <p align="center">
-  <a href="https://wbwijaya.my.id/portfolio">Portfolio &amp; CV</a> &nbsp;&middot;&nbsp;
-  <a href="https://wbwijaya.my.id">Personal Hub</a> &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/wbwijaya/">LinkedIn</a> &nbsp;&middot;&nbsp;
-  <a href="mailto:wbwijaya12@gmail.com">wbwijaya12@gmail.com</a>
+  <a href="https://wbwijaya.my.id/portfolio"><img src="https://img.shields.io/badge/Portfolio_%26_CV-141414?style=flat-square&logo=readthedocs&logoColor=F4F4F2" alt="Portfolio and CV" /></a>
+  <a href="https://wbwijaya.my.id"><img src="https://img.shields.io/badge/wbwijaya.my.id-141414?style=flat-square&logo=googlechrome&logoColor=F4F4F2" alt="Personal Hub" /></a>
+  <a href="https://www.linkedin.com/in/wbwijaya/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=flat-square&logo=linkedin&logoColor=F4F4F2" alt="LinkedIn" /></a>
+  <a href="mailto:wbwijaya12@gmail.com"><img src="https://img.shields.io/badge/Email-141414?style=flat-square&logo=gmail&logoColor=F4F4F2" alt="Email" /></a>
 </p>
+
+Electrical Engineering student at **Universitas Mulawarman** focused on power systems, renewable energy (EBT), low-voltage IoT instrumentation, and interactive 3D/AI web engineering. This profile indexes my production hub, certified AI work, active R&D builds, and open-source study labs.
 
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="22%">Profile Field</th>
-      <th align="left" width="78%">Detail</th>
+      <th align="left" width="22%">Profile</th>
+      <th align="left" width="78%">Summary</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>Education</strong></td>
-      <td>Bachelor of Electrical Engineering, <strong>Universitas Mulawarman</strong> (2022 - Present, GPA <code>3.59 / 4.00</code>)</td>
+      <td>B.Eng. Electrical Engineering, <strong>Universitas Mulawarman</strong> (2022 - Present, GPA <code>3.59 / 4.00</code>)</td>
     </tr>
     <tr>
       <td><strong>Academic Role</strong></td>
-      <td><strong>Computing Lab Assistant</strong> - managing algorithmic and engineering training modules</td>
+      <td><strong>Computing Lab Assistant</strong> - algorithmic and engineering training modules</td>
     </tr>
     <tr>
       <td><strong>Certification</strong></td>
-      <td><strong>Google AI Professional Certificate</strong> in collaboration with <strong>Ekraf RI</strong> (Capstone: Aksi Rasa)</td>
+      <td><strong>Google AI Professional Certificate</strong> x <strong>Ekraf RI</strong> (Capstone: Aksi Rasa)</td>
     </tr>
     <tr>
-      <td><strong>Core Direction</strong></td>
-      <td>Power System Analysis, High &amp; Low Voltage, Solar PV (EBT), IoT R&amp;D, AI Web Apps, and 3D WebGL Simulation</td>
+      <td><strong>Location</strong></td>
+      <td>Bontang / Samarinda, East Kalimantan, Indonesia</td>
     </tr>
   </tbody>
 </table>
 
-<br />
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img alt="" src="./assets/divider-dark.svg" width="100%" />
-</picture>
+### `01` Core Engineering & Technical Stack
 
-### `01` Engineering Scope & Technical Map
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/domains-map-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/domains-map-light.svg" />
-  <img alt="Four-Pillar Technical Architecture: Power & HV, Renewable Energy, Low Voltage & IoT, Web AI & 3D Lab" src="./assets/domains-map-dark.svg" width="100%" />
-</picture>
-
-<br />
+My work bridges physical electrical engineering analysis with modern software interfaces, AI workflows, and real-time 3D visualization.
 
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="22%">Domain</th>
-      <th align="left" width="48%">Engineering Scope</th>
-      <th align="left" width="30%">Primary Stack</th>
+      <th align="left" width="23%">Domain</th>
+      <th align="left" width="47%">Scope of Work</th>
+      <th align="left" width="30%">Primary Tools</th>
     </tr>
   </thead>
   <tbody>
@@ -83,22 +73,31 @@
       <td><code>ESP32</code> <code>MQTT</code> <code>Modbus</code> <code>C/C++</code></td>
     </tr>
     <tr>
-      <td><strong>Web, AI &amp; 3D Simulation</strong></td>
-      <td>Monochrome editorial web, Gemini AI platforms, physically based 3D WebGL labs</td>
+      <td><strong>Web, AI &amp; 3D Lab</strong></td>
+      <td>Monochrome editorial UI, Gemini AI platforms, physically based 3D WebGL labs</td>
       <td><code>React</code> <code>Three.js</code> <code>GSAP</code> <code>Gemini</code></td>
     </tr>
   </tbody>
 </table>
 
-<br />
+<p>
+  <img src="https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=F4F4F2" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-141414?style=flat-square&logo=typescript&logoColor=F4F4F2" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=F4F4F2" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-141414?style=flat-square&logo=vite&logoColor=F4F4F2" alt="Vite" />
+  <img src="https://img.shields.io/badge/Three.js-141414?style=flat-square&logo=threedotjs&logoColor=F4F4F2" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-141414?style=flat-square&logo=tailwindcss&logoColor=F4F4F2" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Firebase-141414?style=flat-square&logo=firebase&logoColor=F4F4F2" alt="Firebase" />
+  <img src="https://img.shields.io/badge/ESP32_%2F_C%2B%2B-141414?style=flat-square&logo=espressif&logoColor=F4F4F2" alt="ESP32" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img alt="" src="./assets/divider-dark.svg" width="100%" />
-</picture>
+<sub>Tools above reflect active engineering simulation, embedded hardware, and production web stacks used across the indexed projects.</sub>
+
+---
 
 ### `02` Project Index
+
+Each project is classified by its real operational stage (`Production`, `Capstone`, `In Development`, `Experimental`, or `Study Lab`) and synchronized automatically via GitHub Actions.
 
 <!-- AUTO-SYNC:PROJECTS:START -->
 <table width="100%">
@@ -147,17 +146,11 @@
 <sub>Auto-synced from <code>projects.manifest.json</code> + GitHub API - 5 projects indexed (2 public repos)</sub>
 <!-- AUTO-SYNC:PROJECTS:END -->
 
-<br />
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img alt="" src="./assets/divider-dark.svg" width="100%" />
-</picture>
+### `03` 3D Simulation Standard
 
-### `03` 3D Simulation Architecture
-
-Every repository containing an interactive 3D simulator follows a **Dual-Entry Standard**: the unified website stays intact at `/`, while the 3D lab is also directly accessible at `/simulation.html` with dedicated physics documentation in `simulations/<module>/README.md`.
+For repositories that include heavy 3D WebGL engineering labs, the main website remains unified at `/` while the 3D simulator is also exposed as a standalone entry at `/simulation.html` with dedicated physics documentation.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sim-architecture-dark.svg" />
@@ -170,74 +163,70 @@ Every repository containing an interactive 3D simulator follows a **Dual-Entry S
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="22%">Simulation Module</th>
-      <th align="left" width="24%">Direct Entry</th>
-      <th align="left" width="54%">Physics &amp; Interactive Controls</th>
+      <th align="left" width="24%">Simulation Lab</th>
+      <th align="left" width="26%">Direct Entry</th>
+      <th align="left" width="50%">Capabilities &amp; Physics</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>Nusanergy 3D Energy Lab</strong></td>
       <td><a href="https://nusanergy.web.id/simulation.html">nusanergy.web.id/simulation.html</a></td>
-      <td>4 renewable scenarios (PLTS, PLTB, PLTA, PLTP), live resource intensity slider, 3 camera presets, and PBR <code>RoomEnvironment</code> lighting</td>
+      <td>4 renewable scenarios (PLTS, PLTB, PLTA, PLTP), real-time intensity slider, 3 camera presets, PBR lighting</td>
     </tr>
     <tr>
       <td><strong>Allvash 3D Silicon Chip Lab</strong></td>
       <td><a href="https://allvash.vercel.app/simulation.html">allvash.vercel.app/simulation.html</a><br /><a href="https://github.com/WBWijaya/allvash-design-simulation-v1.0/tree/main/simulations/3d-chip-lab">3D Docs</a></td>
-      <td>5-tier Flip-Chip BGA (3nm GAA) exploded stack, 4 simulation modes, 4 camera presets, and live thermal flux telemetry</td>
+      <td>5-tier Flip-Chip BGA (3nm GAA) exploded stack, 4 simulation modes, 4 camera presets, live thermal telemetry</td>
     </tr>
   </tbody>
 </table>
 
-<br />
+<sub>Standalone simulation entries bypass landing-page overhead so engineering reviewers can inspect WebGL physics directly.</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img alt="" src="./assets/divider-dark.svg" width="100%" />
-</picture>
+---
 
-### `04` Design System & Open-Source Benchmarks
+### `04` Design Philosophy & Study Lab
 
 > *"Complexity simplified through modern design. Power systems optimized with technological intelligence."*
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/design-system-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/design-system-light.svg" />
-  <img alt="Monochrome Swiss-Editorial Design System and Motion Specification" src="./assets/design-system-dark.svg" width="100%" />
-</picture>
+- **Visual System:** Monochrome Swiss-editorial grid (`#0B0C0E` / `#F8F8F6`), disciplined typography, and clean whitespace.
+- **Interaction Craft:** Purposeful scroll motion (`Lenis` + `GSAP ScrollTrigger`) and physically based 3D (`Three.js` PBR) verified across `1440px`, `768px`, and `375px`.
 
-<br />
+<details>
+  <summary><strong>Open-Source Engineering Benchmarks (power-iot-learning-lab)</strong></summary>
+  <br />
+  <p>Reference repositories studied alongside ETAP, PSIM, and hardware prototyping inside <a href="https://github.com/WBWijaya/power-iot-learning-lab">WBWijaya/power-iot-learning-lab</a>:</p>
+  <table width="100%">
+    <thead>
+      <tr>
+        <th align="left" width="22%">Study Track</th>
+        <th align="left" width="38%">Reference Repositories</th>
+        <th align="left" width="40%">Engineering Objective</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Power Systems</strong></td>
+        <td><a href="https://github.com/e2nIEE/pandapower">pandapower</a> &middot; <a href="https://github.com/PyPSA/PyPSA">PyPSA</a> &middot; <a href="https://github.com/SanPen/VeraGrid">VeraGrid</a></td>
+        <td>Python power flow, contingency, and network modeling alongside ETAP/PSIM</td>
+      </tr>
+      <tr>
+        <td><strong>Solar PV / EBT</strong></td>
+        <td><a href="https://github.com/pvlib/pvlib-python">pvlib-python</a> &middot; <a href="https://github.com/NREL/SAM">NREL SAM</a></td>
+        <td>Solar irradiance, PV array performance modeling, and energy yield simulation</td>
+      </tr>
+      <tr>
+        <td><strong>IoT &amp; Metering</strong></td>
+        <td><a href="https://github.com/openenergymonitor/EmonLib">OpenEnergyMonitor</a> &middot; <a href="https://github.com/esphome/esphome">ESPHome</a></td>
+        <td>Real-time current/voltage sensing, telemetry pipelines, and LV monitoring</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left" width="22%">Study Track</th>
-      <th align="left" width="38%">Reference Repositories (<a href="https://github.com/WBWijaya/power-iot-learning-lab">Lab</a>)</th>
-      <th align="left" width="40%">Engineering Objective</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Power Systems</strong></td>
-      <td><a href="https://github.com/e2nIEE/pandapower">pandapower</a> &middot; <a href="https://github.com/PyPSA/PyPSA">PyPSA</a> &middot; <a href="https://github.com/SanPen/VeraGrid">VeraGrid</a></td>
-      <td>Python power flow, contingency, and network modeling alongside ETAP/PSIM</td>
-    </tr>
-    <tr>
-      <td><strong>Solar PV / EBT</strong></td>
-      <td><a href="https://github.com/pvlib/pvlib-python">pvlib-python</a> &middot; <a href="https://github.com/NREL/SAM">NREL SAM</a></td>
-      <td>Solar irradiance, PV array performance modeling, and energy yield simulation</td>
-    </tr>
-    <tr>
-      <td><strong>IoT &amp; Metering</strong></td>
-      <td><a href="https://github.com/openenergymonitor/EmonLib">OpenEnergyMonitor</a> &middot; <a href="https://github.com/esphome/esphome">ESPHome</a></td>
-      <td>Real-time current/voltage sensing, telemetry pipelines, and LV monitoring</td>
-    </tr>
-  </tbody>
-</table>
-
-<br />
+---
 
 <p align="right">
-  <sub>Minimalist monochrome architecture - Auto-synced via GitHub Actions - <a href="https://wbwijaya.my.id">wbwijaya.my.id</a></sub>
+  <sub>Minimalist monochrome profile - Auto-synced via GitHub Actions - <a href="https://wbwijaya.my.id">wbwijaya.my.id</a></sub>
 </p>
