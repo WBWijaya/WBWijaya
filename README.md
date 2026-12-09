@@ -6,7 +6,7 @@
 
 <br />
 
-Electrical Engineering student at Universitas Mulawarman working on power system analysis, high and low voltage engineering, solar PV systems, and IoT instrumentation. This GitHub serves as my public engineering notebook, open-source study lab, and project archive.
+Electrical Engineering student at **Universitas Mulawarman** focused on **Power System Analysis**, **High & Low Voltage Engineering**, **Solar PV (EBT)**, and **IoT Instrumentation**. This profile indexes live engineering workspaces, active R&D platforms, and experimental 3D simulation architecture.
 
 `Portfolio` [wbwijaya.my.id](https://wbwijaya.my.id) &nbsp;·&nbsp; `LinkedIn` [in/wbwijaya](https://www.linkedin.com/in/wbwijaya/) &nbsp;·&nbsp; `Platform` [nusanergy.web.id](https://nusanergy.web.id) &nbsp;·&nbsp; `Email` [wbwijaya12@gmail.com](mailto:wbwijaya12@gmail.com)
 
@@ -14,28 +14,51 @@ Electrical Engineering student at Universitas Mulawarman working on power system
 
 ### `01` Core Engineering Focus
 
-| Domain | Scope | Tools & Stack |
+| Domain | Engineering Scope | Primary Stack |
 | :--- | :--- | :--- |
-| **Power Analysis & HV** | Load flow, short-circuit, protection coordination, high-voltage fundamentals | `ETAP` `PSIM` `AutoCAD` `Python` |
-| **Renewable Energy (EBT)** | Solar PV sizing, irradiance modeling, grid integration, energy literacy | `pvlib` `PyPSA` `pandapower` |
-| **Low Voltage & IoT R&D** | Electrical panels, power metering, telemetry prototypes, embedded systems | `ESP32` `MQTT` `Modbus` `C/C++` |
-| **Web & Technical Visuals** | Interactive 3D simulations, clean engineering docs, minimalist interfaces | `TypeScript` `Three.js` `Tailwind` |
+| **Power Analysis & HV** | Load flow, short-circuit studies, protection coordination, high-voltage systems | `ETAP` `PSIM` `AutoCAD` `Python` |
+| **Renewable Energy (EBT)** | Solar PV sizing, irradiance modeling, grid integration, clean energy literacy | `pvlib` `PyPSA` `pandapower` |
+| **Low Voltage & IoT R&D** | Electrical panels, energy metering, telemetry pipelines, embedded hardware | `ESP32` `MQTT` `Modbus` `C/C++` |
+| **Web, AI & 3D Simulation** | Interactive WebGL hardware/energy simulators, editorial UI, AI-assisted design systems | `React` `Three.js` `Tailwind` `GSAP` |
 
 ---
 
-### `02` Selected Work & Active Lab
+### `02` Project Index (Synchronized Status)
 
-| Repository / Platform | Role | Description |
+#### `LIVE` Production Systems
+| Project | Access | Scope & Status |
 | :--- | :--- | :--- |
-| **[power-iot-learning-lab](https://github.com/WBWijaya/power-iot-learning-lab)** | `Public Lab` | Structured study notes, simulations, and code reproductions from open-source power system, PV, and IoT repositories. |
-| **[Nusanergy](https://nusanergy.web.id)** | `Web Platform` | Interactive 3D renewable energy literacy and simulation lab built to make clean energy engineering accessible. |
-| **[Laksvara Portal](https://wbwijaya.my.id)** | `Personal Hub` | Minimalist monochrome portfolio, second brain, and personal engineering documentation hub. |
+| **Personal Hub & Portfolio** | [wbwijaya.my.id](https://wbwijaya.my.id) | `Production` — Minimalist monochrome personal website, engineering portfolio, and documentation hub. |
+| **Power & IoT Engineering Lab** | [WBWijaya/power-iot-learning-lab](https://github.com/WBWijaya/power-iot-learning-lab) | `Production` — Core open-source study lab for power system modeling, Solar PV (EBT), and IoT metering. |
+
+#### `DEV` In Development
+| Project | Access | Scope & Status |
+| :--- | :--- | :--- |
+| **Nusanergy** | [nusanergy.web.id](https://nusanergy.web.id) | `In Development` — Renewable energy & system architecture platform; adopting the dual-access web + standalone 3D simulation standard. |
+
+#### `LAB` Experimental — Design, AI & Simulation Lab
+| Project | Full Repository | Standalone 3D Access | Focus |
+| :--- | :--- | :--- | :--- |
+| **Allvash — Design Simulation Architecture** | [allvash-design-simulation](https://github.com/WBWijaya/allvash-design-simulation) | [3D Silicon Chip Lab Docs](https://github.com/WBWijaya/allvash-design-simulation/tree/main/simulations/3d-chip-lab) | `Experimental` — Semiconductor brand showcase, AI-assisted modern editorial web craft, and photorealistic 5-tier Flip-Chip BGA 3D simulator (`index.html` + standalone `/simulation.html`). |
 
 ---
 
-### `03` Open-Source Reference Index
+### `03` Simulation Architecture & Reference Index
 
-Repositories I actively study, benchmark, and adapt inside `power-iot-learning-lab`:
+Repositories containing interactive 3D engineering or hardware simulations follow a dual-entry layout so the unified website and the standalone simulation remain independently accessible:
+
+```text
+repository/
+├── index.html                    # Unified website (editorial + embedded simulation)
+├── simulation.html               # Standalone direct entry for the 3D simulation
+├── simulations/<module>/
+│   └── README.md                 # Dedicated 3D architecture, physics & controls docs
+└── src/
+    ├── main.jsx                  # Full-site bootstrap
+    └── simulation-main.jsx       # Standalone simulation bootstrap
+```
+
+#### Open-Source Reference Index (`power-iot-learning-lab`)
 
 | Track | Reference Repositories | Study Objective |
 | :--- | :--- | :--- |
@@ -46,5 +69,5 @@ Repositories I actively study, benchmark, and adapt inside `power-iot-learning-l
 ---
 
 <p align="right">
-  <sub>Minimalist architecture · Maintained by <a href="https://wbwijaya.my.id">Wisnu Budi Wijaya</a></sub>
+  <sub>Minimalist monochrome architecture · Synchronized by <a href="https://wbwijaya.my.id">Wisnu Budi Wijaya</a></sub>
 </p>
