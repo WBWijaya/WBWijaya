@@ -10,30 +10,30 @@
       "slug": "personal-hub",
       "name": "Personal Hub & Portfolio",
       "category": "LIVE",
-      "status": "Primary Production",
+      "status": "Production",
       "repo": null,
       "visibility": "private",
       "liveUrl": "https://wbwijaya.my.id",
       "standaloneSimUrl": null,
       "standaloneSimDocs": null,
-      "summary": "Primary production personal website, CV hub, and engineering documentation archive."
+      "summary": "Minimalist personal website, CV hub, Second Brain, and Financial Hub."
     },
     {
       "slug": "aksi-rasa",
-      "name": "Aksi Rasa — QR Feedback & Gemini AI Platform",
+      "name": "Aksi Rasa",
       "category": "CERT",
-      "status": "Certified AI Capstone",
+      "status": "Live Demo",
       "program": "Google AI Professional Certificate × Ekraf RI",
       "repo": null,
       "visibility": "private",
-      "liveUrl": "https://aksirasa.netlify.app/",
+      "liveUrl": "https://aksirasa.vercel.app",
       "standaloneSimUrl": null,
       "standaloneSimDocs": null,
-      "summary": "QR customer feedback platform with Gemini AI insight synthesis and PDF/XLSX export."
+      "summary": "QR customer feedback platform with Gemini AI triage and PDF/Excel reports."
     },
     {
       "slug": "nusanergy",
-      "name": "Nusanergy — 3D Renewable Energy Platform",
+      "name": "Nusanergy",
       "category": "DEV",
       "status": "In Development",
       "repo": null,
@@ -41,31 +41,31 @@
       "liveUrl": "https://nusanergy.web.id",
       "standaloneSimUrl": "https://nusanergy.web.id/simulation.html",
       "standaloneSimDocs": null,
-      "summary": "Interactive 3D EBT/PLTS/PLTB/PLTA/PLTP simulation and literacy platform adopting the dual-entry web + standalone /simulation.html architecture."
+      "summary": "Bilingual renewable energy literacy platform and 3D power plant simulator (PLTS, PLTB, PLTA, PLTP)."
     },
     {
-      "slug": "allvash-design-simulation",
+      "slug": "allvash-design-simulation-v1.0",
       "name": "Allvash — Design Simulation Architecture",
       "category": "LAB",
       "status": "Experimental",
-      "repo": "WBWijaya/allvash-design-simulation",
+      "repo": "WBWijaya/allvash-design-simulation-v1.0",
       "visibility": "public",
-      "liveUrl": "https://allvash.vercel.app/",
+      "liveUrl": "https://allvash.vercel.app",
       "standaloneSimUrl": "https://allvash.vercel.app/simulation.html",
-      "standaloneSimDocs": "https://github.com/WBWijaya/allvash-design-simulation/tree/main/simulations/3d-chip-lab",
-      "summary": "Semiconductor brand showcase, AI-assisted Swiss-editorial motion craft, and photorealistic 5-tier Flip-Chip BGA 3D simulator."
+      "standaloneSimDocs": "https://github.com/WBWijaya/allvash-design-simulation-v1.0/tree/main/simulations/3d-chip-lab",
+      "summary": "Semiconductor brand showcase, scroll motion craft, and 5-tier 3D Flip-Chip BGA simulator."
     },
     {
       "slug": "power-iot-learning-lab",
       "name": "Power & IoT Engineering Lab",
       "category": "LAB",
-      "status": "Active Study Lab",
+      "status": "Study Lab",
       "repo": "WBWijaya/power-iot-learning-lab",
       "visibility": "public",
       "liveUrl": null,
       "standaloneSimUrl": null,
       "standaloneSimDocs": null,
-      "summary": "Structured open-source engineering lab for power system analysis, Solar PV (EBT), and IoT metering benchmarks."
+      "summary": "Open-source benchmarks for power system analysis, Solar PV (EBT), and IoT metering."
     }
   ]
 }
