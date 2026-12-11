@@ -135,6 +135,12 @@ Each project is classified by its real operational stage (`Production`, `Capston
       <td>Semiconductor brand showcase, scroll choreography, and 5-tier 3D Flip-Chip BGA simulator.</td>
     </tr>
     <tr>
+      <td><strong>SolarSim 3D CAD</strong></td>
+      <td><code>Experimental</code></td>
+      <td><a href="https://github.com/WBWijaya/solarsim-3d-cad">Repository</a><br /><a href="https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad">3D Docs</a></td>
+      <td>Modular 3D Solar PV CAD simulator, IEC/SNI validator, 19-component education lab, and 5-sheet Excel RAB exporter.</td>
+    </tr>
+    <tr>
       <td><strong>Power &amp; IoT Lab</strong></td>
       <td><code>Study Lab</code></td>
       <td><a href="https://github.com/WBWijaya/power-iot-learning-lab">Repository</a></td>
@@ -143,7 +149,7 @@ Each project is classified by its real operational stage (`Production`, `Capston
   </tbody>
 </table>
 
-<sub>Auto-synced from <code>projects.manifest.json</code> + GitHub API - 5 projects indexed (2 public repos)</sub>
+<sub>Auto-synced from <code>projects.manifest.json</code> + GitHub API - 6 projects indexed (3 public repos)</sub>
 <!-- AUTO-SYNC:PROJECTS:END -->
 
 ---
@@ -178,6 +184,11 @@ For repositories that include heavy 3D WebGL engineering labs, the main website 
       <td><strong>Allvash 3D Silicon Chip Lab</strong></td>
       <td><a href="https://allvash.vercel.app/simulation.html">allvash.vercel.app/simulation.html</a><br /><a href="https://github.com/WBWijaya/allvash-design-simulation-v1.0/tree/main/simulations/3d-chip-lab">3D Docs</a></td>
       <td>5-tier Flip-Chip BGA (3nm GAA) exploded stack, 4 simulation modes, 4 camera presets, live thermal telemetry</td>
+    </tr>
+    <tr>
+      <td><strong>SolarSim 3D CAD Lab</strong></td>
+      <td><a href="https://github.com/WBWijaya/solarsim-3d-cad">Repository</a><br /><a href="https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad">3D Docs</a></td>
+      <td>5 Solar PV scenarios (House to 1 MWp Utility), IEC/SNI sizing, 24h solar trajectory, 19-component exploded CAD</td>
     </tr>
   </tbody>
 </table>
