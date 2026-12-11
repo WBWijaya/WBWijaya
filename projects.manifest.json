@@ -58,12 +58,12 @@
     {
       "slug": "solarsim-3d-cad",
       "name": "SolarSim 3D CAD",
-      "category": "LAB",
-      "status": "Experimental",
+      "category": "LIVE",
+      "status": "Production",
       "repo": "WBWijaya/solarsim-3d-cad",
       "visibility": "public",
-      "liveUrl": null,
-      "standaloneSimUrl": null,
+      "liveUrl": "https://solarlab3d.vercel.app",
+      "standaloneSimUrl": "https://solarlab3d.vercel.app/simulation.html",
       "standaloneSimDocs": "https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad",
       "summary": "Modular 3D Solar PV CAD simulator, IEC/SNI validator, 19-component education lab, and 5-sheet Excel RAB exporter."
     },

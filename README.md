@@ -136,8 +136,8 @@ Each project is classified by its real operational stage (`Production`, `Capston
     </tr>
     <tr>
       <td><strong>SolarSim 3D CAD</strong></td>
-      <td><code>Experimental</code></td>
-      <td><a href="https://github.com/WBWijaya/solarsim-3d-cad">Repository</a><br /><a href="https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad">3D Docs</a></td>
+      <td><code>Production</code></td>
+      <td><a href="https://solarlab3d.vercel.app">solarlab3d.vercel.app</a><br /><a href="https://solarlab3d.vercel.app/simulation.html">3D Sim</a> &middot; <a href="https://github.com/WBWijaya/solarsim-3d-cad">Repo</a> &middot; <a href="https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad">3D Docs</a></td>
       <td>Modular 3D Solar PV CAD simulator, IEC/SNI validator, 19-component education lab, and 5-sheet Excel RAB exporter.</td>
     </tr>
     <tr>
@@ -187,7 +187,7 @@ For repositories that include heavy 3D WebGL engineering labs, the main website 
     </tr>
     <tr>
       <td><strong>SolarSim 3D CAD Lab</strong></td>
-      <td><a href="https://github.com/WBWijaya/solarsim-3d-cad">Repository</a><br /><a href="https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad">3D Docs</a></td>
+      <td><a href="https://solarlab3d.vercel.app/simulation.html">solarlab3d.vercel.app/simulation.html</a><br /><a href="https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad">3D Docs</a></td>
       <td>5 Solar PV scenarios (House to 1 MWp Utility), IEC/SNI sizing, 24h solar trajectory, 19-component exploded CAD</td>
     </tr>
   </tbody>
