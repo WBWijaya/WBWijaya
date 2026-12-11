@@ -59,13 +59,13 @@
       "slug": "solarsim-3d-cad",
       "name": "Allvash Design Simulator",
       "category": "LAB",
-      "status": "Pre-Release · v0.4.0-beta",
+      "status": "Pre-Release · v0.5.0-beta",
       "repo": "WBWijaya/solarsim-3d-cad",
       "visibility": "public",
       "liveUrl": "https://solarlab3d.vercel.app",
       "standaloneSimUrl": "https://solarlab3d.vercel.app/simulation.html",
       "standaloneSimDocs": "https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad",
-      "summary": "Modular 3D Solar PV CAD simulator (SolarSim 3D), IEC/SNI validator, 19-component education lab, and 5-sheet Excel RAB exporter."
+      "summary": "Modular 3D Solar PV CAD simulator (SolarSim 3D), 12 PV & 34 Inverter HOMER catalog, IEC/SNI validator, and 5-sheet Excel RAB exporter."
     },
     {
       "slug": "power-iot-learning-lab",
