@@ -10,7 +10,7 @@
       "slug": "personal-hub",
       "name": "Personal Hub",
       "category": "LIVE",
-      "status": "Production",
+      "status": "Official · v1.1.0",
       "repo": null,
       "visibility": "private",
       "liveUrl": "https://wbwijaya.my.id",
@@ -19,10 +19,10 @@
       "summary": "Personal website, CV portfolio, Second Brain, and Financial Hub."
     },
     {
-      "slug": "aksi-rasa",
-      "name": "Aksi Rasa",
-      "category": "CERT",
-      "status": "Capstone",
+      "slug": "aksirasa",
+      "name": "Aksirasa",
+      "category": "LIVE",
+      "status": "Official · v1.0.0",
       "program": "Google AI Professional Certificate x Ekraf RI",
       "repo": null,
       "visibility": "private",
@@ -34,8 +34,8 @@
     {
       "slug": "nusanergy",
       "name": "Nusanergy",
-      "category": "DEV",
-      "status": "In Development",
+      "category": "LIVE",
+      "status": "Official · v1.0.0",
       "repo": null,
       "visibility": "private",
       "liveUrl": "https://nusanergy.web.id",
@@ -57,15 +57,15 @@
     },
     {
       "slug": "solarsim-3d-cad",
-      "name": "SolarSim 3D CAD",
-      "category": "LIVE",
-      "status": "Production",
+      "name": "Allvash Design Simulator",
+      "category": "LAB",
+      "status": "Pre-Release · v0.4.0-beta",
       "repo": "WBWijaya/solarsim-3d-cad",
       "visibility": "public",
       "liveUrl": "https://solarlab3d.vercel.app",
       "standaloneSimUrl": "https://solarlab3d.vercel.app/simulation.html",
       "standaloneSimDocs": "https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad",
-      "summary": "Modular 3D Solar PV CAD simulator, IEC/SNI validator, 19-component education lab, and 5-sheet Excel RAB exporter."
+      "summary": "Modular 3D Solar PV CAD simulator (SolarSim 3D), IEC/SNI validator, 19-component education lab, and 5-sheet Excel RAB exporter."
     },
     {
       "slug": "power-iot-learning-lab",

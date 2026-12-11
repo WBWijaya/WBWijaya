@@ -33,7 +33,7 @@ Electrical Engineering student at **Universitas Mulawarman** focused on power sy
     </tr>
     <tr>
       <td><strong>Certification</strong></td>
-      <td><strong>Google AI Professional Certificate</strong> x <strong>Ekraf RI</strong> (Capstone: Aksi Rasa)</td>
+      <td><strong>Google AI Professional Certificate</strong> x <strong>Ekraf RI</strong> (Capstone: Aksirasa)</td>
     </tr>
     <tr>
       <td><strong>Location</strong></td>
@@ -97,7 +97,7 @@ My work bridges physical electrical engineering analysis with modern software in
 
 ### `02` Project Index
 
-Each project is classified by its real operational stage (`Production`, `Capstone`, `In Development`, `Experimental`, or `Study Lab`) and synchronized automatically via GitHub Actions.
+Each project is classified by its Semantic Versioning & operational stage (`Official`, `Pre-Release`, `Experimental`, or `Study Lab`) and synchronized automatically via GitHub Actions.
 
 <!-- AUTO-SYNC:PROJECTS:START -->
 <table width="100%">
@@ -112,19 +112,19 @@ Each project is classified by its real operational stage (`Production`, `Capston
   <tbody>
     <tr>
       <td><strong>Personal Hub</strong></td>
-      <td><code>Production</code></td>
+      <td><code>Official · v1.1.0</code></td>
       <td><a href="https://wbwijaya.my.id">wbwijaya.my.id</a></td>
       <td>Personal website, CV portfolio, Second Brain, and Financial Hub.</td>
     </tr>
     <tr>
-      <td><strong>Aksi Rasa</strong></td>
-      <td><code>Capstone</code></td>
+      <td><strong>Aksirasa</strong></td>
+      <td><code>Official · v1.0.0</code></td>
       <td><a href="https://aksirasa.vercel.app">aksirasa.vercel.app</a></td>
       <td>QR customer feedback platform with Gemini AI triage and PDF/Excel reports.<br /><sub>Google AI Professional Certificate x Ekraf RI</sub></td>
     </tr>
     <tr>
       <td><strong>Nusanergy</strong></td>
-      <td><code>In Development</code></td>
+      <td><code>Official · v1.0.0</code></td>
       <td><a href="https://nusanergy.web.id">nusanergy.web.id</a><br /><a href="https://nusanergy.web.id/simulation.html">3D Sim</a></td>
       <td>Renewable energy literacy platform and 3D power plant simulator (PLTS, PLTB, PLTA, PLTP).</td>
     </tr>
@@ -135,10 +135,10 @@ Each project is classified by its real operational stage (`Production`, `Capston
       <td>Semiconductor brand showcase, scroll choreography, and 5-tier 3D Flip-Chip BGA simulator.</td>
     </tr>
     <tr>
-      <td><strong>SolarSim 3D CAD</strong></td>
-      <td><code>Production</code></td>
+      <td><strong>Allvash Design Simulator</strong></td>
+      <td><code>Pre-Release · v0.4.0-beta</code></td>
       <td><a href="https://solarlab3d.vercel.app">solarlab3d.vercel.app</a><br /><a href="https://solarlab3d.vercel.app/simulation.html">3D Sim</a> &middot; <a href="https://github.com/WBWijaya/solarsim-3d-cad">Repo</a> &middot; <a href="https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad">3D Docs</a></td>
-      <td>Modular 3D Solar PV CAD simulator, IEC/SNI validator, 19-component education lab, and 5-sheet Excel RAB exporter.</td>
+      <td>Modular 3D Solar PV CAD simulator (SolarSim 3D), IEC/SNI validator, 19-component education lab, and 5-sheet Excel RAB exporter.</td>
     </tr>
     <tr>
       <td><strong>Power &amp; IoT Lab</strong></td>
@@ -186,7 +186,7 @@ For repositories that include heavy 3D WebGL engineering labs, the main website 
       <td>5-tier Flip-Chip BGA (3nm GAA) exploded stack, 4 simulation modes, 4 camera presets, live thermal telemetry</td>
     </tr>
     <tr>
-      <td><strong>SolarSim 3D CAD Lab</strong></td>
+      <td><strong>Allvash Design Simulator (SolarSim 3D)</strong></td>
       <td><a href="https://solarlab3d.vercel.app/simulation.html">solarlab3d.vercel.app/simulation.html</a><br /><a href="https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad">3D Docs</a></td>
       <td>5 Solar PV scenarios (House to 1 MWp Utility), IEC/SNI sizing, 24h solar trajectory, 19-component exploded CAD</td>
     </tr>
