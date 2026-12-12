@@ -58,8 +58,8 @@
     {
       "slug": "solarsim-3d-cad",
       "name": "Allvash Design Simulator",
-      "category": "LIVE",
-      "status": "Official · v1.0.0",
+      "category": "LAB",
+      "status": "Pre-Release · v1.0.0-rc.2",
       "repo": "WBWijaya/solarsim-3d-cad",
       "visibility": "public",
       "liveUrl": "https://solarlab3d.vercel.app",
