@@ -136,7 +136,7 @@ Each project is classified by its Semantic Versioning & operational stage (`Offi
     </tr>
     <tr>
       <td><strong>Allvash Design Simulator</strong></td>
-      <td><code>Pre-Release · v1.0.0-rc.2</code></td>
+      <td><code>Pre-Release · v1.0.0-rc.3</code></td>
       <td><a href="https://solarlab3d.vercel.app">solarlab3d.vercel.app</a><br /><a href="https://solarlab3d.vercel.app/simulation.html">3D Sim</a> &middot; <a href="https://github.com/WBWijaya/solarsim-3d-cad">Repo</a> &middot; <a href="https://github.com/WBWijaya/solarsim-3d-cad/tree/main/simulations/solarsim-3d-cad">3D Docs</a></td>
       <td>Modular 3D Solar PV CAD simulator (SolarSim 3D), 12 PV &amp; 34 Inverter HOMER catalog, IEC/SNI/PUIL validator, auto SLD, and 5-sheet Excel RAB exporter.</td>
     </tr>
